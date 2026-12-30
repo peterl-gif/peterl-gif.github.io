@@ -24,3 +24,4 @@ Live at https://peterleeb.com. This repo is the source for the site. GitHub requ
 ## Build log
 
 - 2026-12-29: Site built from the Jon Barron template, content migrated from the old Google Site, intro rewritten, custom domain peterleeb.com connected with HTTPS.
+- 2026-12-30: Added "Talks and writing" section (one embedded Vimeo video, one linked thumbnail, one Substack essay). Stylesheet link now carries a ?v= number; bump it when CSS changes.
